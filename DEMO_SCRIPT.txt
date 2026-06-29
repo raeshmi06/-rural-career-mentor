@@ -1,0 +1,24 @@
+[0:00 — HOOK]
+Hello everyone. Many talented youth in rural areas of India face a critical challenge: they lack access to quality career guidance, leaving them unaware of vocational schemes, training programs, and emerging digital careers that could lift their families out of poverty. (pause)
+
+[0:20 — WHAT IT IS]
+To bridge this gap, I built the Rural Career Mentor AI, a localized, multi-agent assistant designed for the "Agents for Good" track. It translates raw student profiles—their education, interests, and location—into a structured, realistic career roadmap. (pause)
+
+[0:40 — SHOW THE BANNER]
+(show assets/cover_page_banner.png)
+As you can see on our project banner, this is a secure, intelligent, and highly practical mentor tailored specifically to empower rural students. (pause)
+
+[1:00 — ARCHITECTURE]
+(show assets/architecture_diagram.png)
+Let's look at the workflow architecture. Our entry node is parse_student_input, which feeds directly into the security_checkpoint. This gate checks for prompt injection and redacts PII like Aadhaar cards or phone numbers. If safe, it passes the query to the skills_evaluator agent. This agent evaluates the profile and uses our custom MCP server tools to find trending jobs in that region. Next, the evaluation data is formatted by prepare_mapper_input and passed to the career_mapper agent, which queries the MCP server again for free government courses and training. Finally, format_final_response compiles this into a clean, markdown career roadmap. (pause)
+
+[2:00 — LIVE DEMO]
+(switch to playground at localhost:18081)
+Now, let's look at a live demo of the system. I will paste this input: "I am a 12th pass student from Wardha, Maharashtra. I am interested in technology and agriculture. I know how to use a smartphone and basic computers. My goal is to find a local job to support my family." (pause)
+As the graph runs, the security checkpoint passes the clean query. The evaluator recommends domains like Agricultural Technology. The mapper calls our local MCP tools to fetch the DGCA Remote Pilot certification steps for drone operation and local training at the Wardha Krishi Vigyan Kendra. The final output is rendered as a clean, actionable guide. (pause)
+
+[3:00 — SECURITY & MCP]
+To protect user privacy, our security checkpoint automatically redacts sensitive data like Aadhaar numbers. And our MCP server exposes local, specific APIs like get_local_skill_centres, get_rural_job_trends, and search_career_resources to fetch real training and career pathways. (pause)
+
+[3:30 — IMPACT / CLOSE]
+By connecting rural students directly to free vocational training and government schemes, Rural Career Mentor AI makes professional career guidance accessible to everyone. Thank you.

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌱 Rural Career Mentor AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-logo">🌱</div>
+                <div class="brand-info">
+                    <h1>Rural Career Mentor</h1>
+                    <span class="version">ADK Multi-Agent AI</span>
+                </div>
+            </div>
+            
+            <nav class="nav-menu">
+                <button class="nav-btn active" data-tab="mentor">
+                    <span class="icon">🎯</span> Onboarding & Mentor
+                </button>
+                <button class="nav-btn" data-tab="trends">
+                    <span class="icon">📈</span> Rural Job Trends
+                </button>
+                <button class="nav-btn" data-tab="skills">
+                    <span class="icon">🏘️</span> Skill Centers
+                </button>
+                <button class="nav-btn" data-tab="architecture">
+                    <span class="icon">⚙️</span> Architecture & Tech
+                </button>
+            </nav>
+            
+            <div class="security-status-card">
+                <div class="security-badge">
+                    <span class="badge-icon">🛡️</span> Secure Connection
+                </div>
+                <p>All inputs are sanitized by the Security Checkpoint node to protect PII and prevent prompt injection.</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-left">
+                    <span class="breadcrumb">Dashboard</span>
+                    <h2 id="page-title">Personalized Career Mentor</h2>
+                </div>
+                <div class="api-status">
+                    <span class="status-dot online"></span>
+                    <span>API Server Connected</span>
+                </div>
+            </header>
+
+            <!-- Tab Content: Mentor -->
+            <section class="tab-content active" id="tab-mentor">
+                <div class="grid-layout">
+                    <!-- Form Card -->
+                    <div class="card glass form-card" id="onboarding-card">
+                        <div class="card-header">
+                            <h3>👋 Tell Us About Yourself</h3>
+                            <p>Fill in this simple profile form to get a personalized career roadmap from our multi-agent AI workflow.</p>
+                        </div>
+                        <form id="onboarding-form">
+                            <div class="form-group">
+                                <label for="student-name">Your Full Name</label>
+                                <input type="text" id="student-name" placeholder="Enter your name" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-education">Highest Education Completed</label>
+                                    <select id="student-education" required>
+                                        <option value="" disabled selected>Select education level</option>
+                                        <option value="8th Pass">8th Pass</option>
+                                        <option value="10th Pass">10th Pass</option>
+                                        <option value="12th Pass">12th Pass</option>
+                                        <option value="Graduate">Graduate / Degree Holder</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-state">Your State</label>
+                                    <select id="student-state" required>
+                                        <option value="" disabled selected>Select your state / UT</option>
+
+                                        <optgroup label="── South India ──">
+                                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                            <option value="Karnataka">Karnataka</option>
+                                            <option value="Kerala">Kerala</option>
+                                            <option value="Tamil Nadu">Tamil Nadu</option>
+                                            <option value="Telangana">Telangana</option>
+                                        </optgroup>
+
+                                        <optgroup label="── North India ──">
+                                            <option value="Delhi">Delhi</option>
+                                            <option value="Haryana">Haryana</option>
+                                            <option value="Himachal Pradesh">Himachal Pradesh</option>
+                                            <option value="Jammu & Kashmir">Jammu &amp; Kashmir</option>
+                                            <option value="Punjab">Punjab</option>
+                                            <option value="Rajasthan">Rajasthan</option>
+                                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                            <option value="Uttarakhand">Uttarakhand</option>
+                                        </optgroup>
+
+                                        <optgroup label="── East India ──">
+                                            <option value="Bihar">Bihar</option>
+                                            <option value="Jharkhand">Jharkhand</option>
+                                            <option value="Odisha">Odisha</option>
+                                            <option value="West Bengal">West Bengal</option>
+                                        </optgroup>
+
+                                        <optgroup label="── West India ──">
+                                            <option value="Goa">Goa</option>
+                                            <option value="Gujarat">Gujarat</option>
+                                            <option value="Maharashtra">Maharashtra</option>
+                                        </optgroup>
+
+                                        <optgroup label="── Central India ──">
+                                            <option value="Chhattisgarh">Chhattisgarh</option>
+                                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                        </optgroup>
+
+                                        <optgroup label="── Northeast India ──">
+                                            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                                            <option value="Assam">Assam</option>
+                                            <option value="Manipur">Manipur</option>
+                                            <option value="Meghalaya">Meghalaya</option>
+                                            <option value="Mizoram">Mizoram</option>
+                                            <option value="Nagaland">Nagaland</option>
+                                            <option value="Sikkim">Sikkim</option>
+                                            <option value="Tripura">Tripura</option>
+                                        </optgroup>
+
+                                        <optgroup label="── Union Territories ──">
+                                            <option value="Andaman & Nicobar Islands">Andaman &amp; Nicobar Islands</option>
+                                            <option value="Chandigarh">Chandigarh</option>
+                                            <option value="Dadra & Nagar Haveli">Dadra &amp; Nagar Haveli and Daman &amp; Diu</option>
+                                            <option value="Ladakh">Ladakh</option>
+                                            <option value="Lakshadweep">Lakshadweep</option>
+                                            <option value="Puducherry">Puducherry</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-interest">Primary Area of Interest</label>
+                                    <select id="student-interest" required>
+                                        <option value="" disabled selected>Select interest</option>
+                                        <option value="agriculture">Agriculture & Organic Farming</option>
+                                        <option value="healthcare">Healthcare & Community Support</option>
+                                        <option value="it">Computers, IT & Digital Services</option>
+                                        <option value="education">Teaching & Rural Education</option>
+                                        <option value="handicrafts">Handicrafts, Textiles & Self-Employment</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-language">Preferred Language</label>
+                                    <select id="student-language" required>
+                                        <option value="English">English</option>
+                                        <option value="Hindi">Hindi</option>
+                                        <option value="Tamil">Tamil</option>
+                                        <option value="Telugu">Telugu</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="student-notes">Any other details / work experience / goals?</label>
+                                <textarea id="student-notes" rows="3" placeholder="Tell us what you want to achieve... (e.g. 'I want to open a small shop in my village' or 'I like working with computers')"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Generate My Career Roadmap 🚀
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Chat / Response Container -->
+                    <div class="card glass chat-card hidden" id="chat-container">
+                        <div class="card-header chat-header">
+                            <div>
+                                <h3 id="chat-student-name">Career Recommendation Session</h3>
+                                <div class="active-profile-tags" id="profile-tags-container"></div>
+                            </div>
+                            <button class="btn btn-secondary btn-sm" id="reset-onboarding">Reset Form</button>
+                        </div>
+                        
+                        <div class="chat-messages" id="chat-messages-box">
+                            <div class="message system-message">
+                                <div class="msg-avatar">🤖</div>
+                                <div class="msg-content">
+                                    <p>AI Career Mentor is initializing the workflow graph...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="chat-input-area">
+                            <input type="text" id="chat-input" placeholder="Ask a follow-up question... (e.g. 'What training is needed for digital services?')">
+                            <button class="btn btn-primary" id="chat-send-btn">Send ➡️</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab Content: Trends -->
+            <section class="tab-content" id="tab-trends">
+                <div class="card glass">
+                    <div class="card-header">
+                        <h3>📈 Rural Job Market Trends</h3>
+                        <p>Explore current growth outlooks, popular jobs, and salary ranges across various sectors in rural India.</p>
+                    </div>
+                    <div class="trends-tabs">
+                        <button class="trend-tab-btn active" data-sector="agriculture">🌾 Agriculture</button>
+                        <button class="trend-tab-btn" data-sector="healthcare">🏥 Healthcare</button>
+                        <button class="trend-tab-btn" data-sector="it">💻 IT & Digital</button>
+                        <button class="trend-tab-btn" data-sector="education">📚 Education</button>
+                    </div>
+                    <div class="trend-details-card" id="trend-details-box">
+                        <!-- Content pre-loaded via JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab Content: Skills -->
+            <section class="tab-content" id="tab-skills">
+                <div class="card glass">
+                    <div class="card-header">
+                        <h3>🏘️ Skill Centers & Training Programs</h3>
+                        <p>Access information on vocational training centers, government schemes, and digital learning platforms.</p>
+                    </div>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-info-card">
+                            <h4>🏫 Pradhan Mantri Kaushal Vikas Yojana (PMKVY)</h4>
+                            <p>Free skill training programs in fields like agriculture, healthcare, IT, and electronics. Certifications are recognized nationwide.</p>
+                            <span class="skill-tag">Govt Scheme</span>
+                        </div>
+                        <div class="skill-info-card">
+                            <h4>🌾 Krishi Vigyan Kendras (KVKs)</h4>
+                            <p>Agricultural extension centers across every district in India providing training in modern farming techniques, organic cultivation, and agro-processing.</p>
+                            <span class="skill-tag">Agriculture</span>
+                        </div>
+                        <div class="skill-info-card">
+                            <h4>💻 Common Service Centers (CSCs)</h4>
+                            <p>CSCs act as access points for digital services and vocational training. Students can learn digital literacy and run entrepreneurship operations.</p>
+                            <span class="skill-tag">Digital Skills</span>
+                        </div>
+                        <div class="skill-info-card">
+                            <h4>🏥 National Health Mission (NHM) Trainings</h4>
+                            <p>Local and state programs to train Community Health Officers, Pharmacy assistants, and lab technicians in district health centers.</p>
+                            <span class="skill-tag">Healthcare</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab Content: Architecture -->
+            <section class="tab-content" id="tab-architecture">
+                <div class="card glass">
+                    <div class="card-header">
+                        <h3>⚙️ ADK Multi-Agent Architecture</h3>
+                        <p>Our agent uses Google's Agent Development Kit (ADK) 2.0 Workflow Engine to route decisions securely.</p>
+                    </div>
+                    
+                    <div class="architecture-visuals">
+                        <div class="diagram-container">
+                            <h4>📊 System Workflow Diagram</h4>
+                            <img src="/ui/assets/architecture_diagram.png" alt="Architecture Diagram" class="diagram-img" onerror="this.src='../assets/architecture_diagram.png'">
+                        </div>
+                        <div class="diagram-container">
+                            <h4>🎨 Application Banner</h4>
+                            <img src="/ui/assets/cover_page_banner.png" alt="Cover Banner" class="diagram-img" onerror="this.src='../assets/cover_page_banner.png'">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Feedback Float Toast/Modal -->
+    <div class="feedback-widget" id="feedback-widget">
+        <button class="feedback-toggle" id="feedback-toggle-btn">💬 Send Feedback</button>
+        <div class="feedback-panel hidden" id="feedback-panel">
+            <h4>Share Your Feedback</h4>
+            <textarea id="feedback-text" placeholder="Tell us about your experience..." rows="3"></textarea>
+            <div class="feedback-rating">
+                <span class="star" data-rating="1">★</span>
+                <span class="star" data-rating="2">★</span>
+                <span class="star" data-rating="3">★</span>
+                <span class="star" data-rating="4">★</span>
+                <span class="star" data-rating="5">★</span>
+            </div>
+            <button class="btn btn-primary btn-sm btn-block" id="feedback-submit-btn">Submit Feedback</button>
+        </div>
+    </div>
+
+    <script src="/ui/app.js"></script>
+</body>
+</html>
