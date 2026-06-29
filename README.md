@@ -125,7 +125,7 @@ graph TD
    git add .
    git commit -m "Initial commit: rural-career-mentor ADK agent"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/rural-career-mentor.git
+   git remote add origin https://github.com/raeshmi06/Rural-career-mentor.git
    git push -u origin main
    ```
 
